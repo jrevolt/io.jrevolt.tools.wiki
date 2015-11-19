@@ -1,7 +1,5 @@
 
-You need JRevolt Launcher
-
-https://github.com/jrevolt/io.jrevolt.launcher/wiki
+You need [JRevolt Launcher](https://github.com/jrevolt/io.jrevolt.launcher/wiki)
 
     $ jrevolt.sh io.jrevolt.tools:io.jrevolt.tools.tomcat:develop-SNAPSHOT
 

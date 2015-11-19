@@ -1,7 +1,7 @@
-1. [Home]
+1. [Home](Home)
 2. [About](About)
-3. [Requirements]
-4. [Installation]
-5. [Getting Started]
-6. [Reference]
-7. [FAQ]
+3. [Requirements](Requirements)
+4. [Installation](Installation)
+5. [Getting Started](Getting Started)
+6. [Reference](Reference)
+7. [FAQ](FAQ)
